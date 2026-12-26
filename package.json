@@ -1,0 +1,25 @@
+{
+  "name": "runta-policy-gate",
+  "version": "0.1.0",
+  "description": "Offline checker for Runta runtime configs, Python and TypeScript SDK code, CLI scripts, and MCP configs: egress allowlists, secret handling, checkpoints, and durability.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "runta-policy-gate": "./bin/runta-policy-gate.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
